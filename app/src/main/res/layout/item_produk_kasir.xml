@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardBackgroundColor="@color/white"
+    app:cardCornerRadius="18dp"
+    app:cardElevation="2dp"
+    app:strokeColor="@color/soft_cream"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="12dp">
+
+        <!-- FOTO PRODUK -->
+        <ImageView
+            android:id="@+id/ivFotoProdukKasir"
+            android:layout_width="76dp"
+            android:layout_height="88dp"
+            android:background="@color/soft_cream"
+            android:contentDescription="@string/contoh_nama_produk"
+            android:scaleType="centerCrop"
+            android:src="@drawable/img_croissant" />
+
+        <!-- INFORMASI PRODUK -->
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_weight="1"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvNamaProdukKasir"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/contoh_nama_produk"
+                android:textColor="@color/coffee"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvKategoriKasir"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="3dp"
+                android:text="@string/contoh_kategori_produk"
+                android:textColor="@color/muted_brown"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvHargaKasir"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="@string/contoh_harga_produk"
+                android:textColor="@color/burgundy"
+                android:textSize="15sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvStokKasir"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="@string/contoh_stok_produk"
+                android:textColor="@color/muted_brown"
+                android:textSize="11sp" />
+
+        </LinearLayout>
+
+        <!-- TOMBOL TAMBAH -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnTambahKeKeranjang"
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:layout_marginStart="6dp"
+            android:minWidth="0dp"
+            android:paddingStart="10dp"
+            android:paddingEnd="10dp"
+            android:text="@string/kasir_tambah"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textSize="12sp"
+            app:backgroundTint="@color/burgundy"
+            app:cornerRadius="12dp" />
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

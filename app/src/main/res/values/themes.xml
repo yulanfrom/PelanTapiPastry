@@ -1,0 +1,72 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.PelanTapiPastry" parent="Theme.Material3.DayNight.NoActionBar">
+
+        <!-- Window Background -->
+        <item name="android:windowBackground">@color/cream</item>
+
+        <!-- Warna utama -->
+        <item name="colorPrimary">@color/burgundy</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <!-- Warna sekunder -->
+        <item name="colorSecondary">@color/caramel</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <!-- Warna container -->
+        <item name="colorPrimaryContainer">@color/soft_cream</item>
+        <item name="colorOnPrimaryContainer">@color/coffee</item>
+        <item name="colorSecondaryContainer">@color/light_burgundy</item>
+        <item name="colorOnSecondaryContainer">@color/coffee</item>
+
+        <!-- Warna background dan teks -->
+        <item name="colorSurface">@color/white</item>
+        <item name="colorOnSurface">@color/coffee</item>
+        <item name="colorSurfaceVariant">@color/cream</item>
+        <item name="colorOnSurfaceVariant">@color/muted_brown</item>
+
+        <!-- Warna error -->
+        <item name="colorError">@color/burgundy</item>
+        <item name="colorOnError">@color/white</item>
+
+        <!-- Status bar -->
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Bottom Navigation Style -->
+        <item name="bottomNavigationStyle">@style/Widget.App.BottomNavigationView</item>
+
+    </style>
+
+    <style name="Widget.App.BottomNavigationView" parent="Widget.Material3.BottomNavigationView">
+        <item name="itemActiveIndicatorStyle">@style/Widget.App.BottomNavigationView.ActiveIndicator</item>
+        <item name="itemRippleColor">@color/light_burgundy</item>
+    </style>
+
+    <style name="Widget.App.BottomNavigationView.ActiveIndicator" parent="Widget.Material3.BottomNavigationView.ActiveIndicator">
+        <item name="android:color">@color/light_burgundy</item>
+    </style>
+
+    <style name="Theme.PelanTapiPastry" parent="Base.Theme.PelanTapiPastry" />
+
+    <!-- Theme Khusus Splash Screen Kustom -->
+    <style name="Theme.App.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Android 12+ System Splash Screen (Transparan agar tidak timpa/double logo) -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/cream</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/ic_transparent</item>
+    </style>
+
+    <!-- Legacy Splash Theme -->
+    <style name="Theme.App.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/cream</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_transparent</item>
+        <item name="postSplashScreenTheme">@style/Theme.PelanTapiPastry</item>
+    </style>
+</resources>

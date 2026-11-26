@@ -1,0 +1,16 @@
+<resources>
+    <color name="cream">#FFF9E9</color>
+    <color name="white">#FFFFFF</color>
+
+    <color name="coffee">#5B241B</color>
+    <color name="caramel">#E85B32</color>
+
+    <color name="sage_green">#E85B32</color>
+    <color name="dark_sage">#5B241B</color>
+    <color name="soft_cream">#FFF3D9</color>
+    <color name="butter_yellow">#F4C66A</color>
+    <color name="muted_brown">#936F61</color>
+
+    <color name="burgundy">#B92F3F</color>
+    <color name="light_burgundy">#FCE8E8</color>
+</resources>

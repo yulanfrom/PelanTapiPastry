@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_pastry_pattern">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="false"
+        android:clipToPadding="false"
+        android:paddingVertical="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginHorizontal="28dp"
+            android:orientation="vertical"
+            android:gravity="center_horizontal"
+            android:paddingHorizontal="22dp"
+            android:paddingVertical="18dp"
+            android:background="@drawable/bg_login_card"
+            android:elevation="5dp">
+
+            <!-- Logo -->
+            <ImageView
+                android:layout_width="95dp"
+                android:layout_height="95dp"
+                android:src="@drawable/logo_pelan_tapi_pastry"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/app_name" />
+
+            <!-- Judul -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/buat_akun_baru"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:textColor="@color/coffee"
+                android:layout_marginTop="5dp" />
+
+            <!-- Tagline -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/register_tagline"
+                android:textSize="13sp"
+                android:textColor="@color/coffee"
+                android:gravity="center"
+                android:layout_marginTop="4dp"
+                android:layout_marginBottom="15dp" />
+
+            <!-- Nama lengkap -->
+            <EditText
+                android:id="@+id/etNama"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:hint="@string/nama_lengkap"
+                android:inputType="textPersonName"
+                android:padding="10dp"
+                android:textSize="14sp"
+                android:textColor="@color/coffee"
+                android:textColorHint="#936F61"
+                android:backgroundTint="@color/caramel" />
+
+            <!-- Email -->
+            <EditText
+                android:id="@+id/etEmail"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:hint="@string/email"
+                android:inputType="textEmailAddress"
+                android:padding="10dp"
+                android:textSize="14sp"
+                android:textColor="@color/coffee"
+                android:textColorHint="#936F61"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/caramel" />
+
+            <!-- Password -->
+            <EditText
+                android:id="@+id/etPassword"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:hint="@string/password_minimal"
+                android:inputType="textPassword"
+                android:padding="10dp"
+                android:textSize="14sp"
+                android:textColor="@color/coffee"
+                android:textColorHint="#936F61"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/caramel" />
+
+            <!-- Konfirmasi password -->
+            <EditText
+                android:id="@+id/etKonfirmasiPassword"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:hint="@string/konfirmasi_password"
+                android:inputType="textPassword"
+                android:padding="10dp"
+                android:textSize="14sp"
+                android:textColor="@color/coffee"
+                android:textColorHint="#936F61"
+                android:layout_marginTop="8dp"
+                android:backgroundTint="@color/caramel" />
+
+            <!-- Tombol daftar -->
+            <Button
+                android:id="@+id/btnRegister"
+                android:layout_width="match_parent"
+                android:layout_height="46dp"
+                android:text="@string/daftar_sekarang"
+                android:textColor="@color/white"
+                android:textStyle="bold"
+                android:textAllCaps="false"
+                android:layout_marginTop="16dp"
+                android:backgroundTint="@color/burgundy" />
+
+            <!-- Kembali ke login -->
+            <TextView
+                android:id="@+id/tvLogin"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="@string/sudah_punya_akun"
+                android:textColor="@color/burgundy"
+                android:textSize="14sp"
+                android:textStyle="bold"
+                android:layout_marginTop="14dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</FrameLayout>

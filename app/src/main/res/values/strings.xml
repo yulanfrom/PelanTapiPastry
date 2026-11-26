@@ -1,0 +1,328 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nama aplikasi -->
+    <string name="app_name">Pelan Tapi PASTRY</string>
+
+    <!-- Navigasi -->
+    <string name="menu_beranda">Beranda</string>
+    <string name="menu_inventaris">Inventaris</string>
+    <string name="menu_riwayat">Riwayat</string>
+
+    <!-- Umum -->
+    <string name="tambah_produk">Tambah Produk</string>
+    <string name="detail_produk">Detail Produk</string>
+    <string name="transaksi_stok">Transaksi Stok</string>
+    <string name="simpan">Simpan</string>
+    <string name="batal">Batal</string>
+    <string name="kembali">Kembali</string>
+    <string name="hapus">Hapus</string>
+    <string name="edit">Edit</string>
+    <string name="keluar">Keluar dari Akun</string>
+
+    <!-- Form produk -->
+    <string name="nama_produk">Nama Produk</string>
+    <string name="kategori">Kategori</string>
+    <string name="harga">Harga</string>
+    <string name="stok">Stok</string>
+    <string name="tanggal_kadaluarsa">Tanggal Kedaluwarsa</string>
+
+    <!-- Transaksi -->
+    <string name="pilih_produk">Pilih Produk</string>
+    <string name="jenis_transaksi">Jenis Transaksi</string>
+    <string name="jumlah_stok">Jumlah Stok</string>
+    <string name="tanggal_transaksi">Tanggal Transaksi</string>
+    <string name="stok_masuk">Masuk</string>
+    <string name="stok_keluar">Keluar</string>
+
+    <!-- Pesan -->
+    <string name="data_kosong">Belum ada data</string>
+    <string name="stok_menipis">Stok Menipis</string>
+    <string name="konfirmasi_hapus">Apakah kamu yakin ingin menghapus produk ini?</string>
+    <string name="konfirmasi_logout">Apakah kamu yakin ingin keluar dari akun?</string>
+
+    <!-- Header Beranda -->
+    <string name="brand_pelan_tapi">Pelan Tapi</string>
+    <string name="brand_pastry">PASTRY.</string>
+    <string name="tagline_bakery">YOUR LITTLE BAKERY SPACE</string>
+    <string name="deskripsi_beranda">Kelola setiap rasa dan detail bisnis pastry-mu.</string>
+
+    <!-- Banner Beranda -->
+    <string name="freshly_baked">FRESHLY BAKED</string>
+    <string name="banner_judul">A little sweetness, every day.</string>
+    <string name="banner_deskripsi">Pastikan semua produk tercatat dengan baik.</string>
+
+    <!-- Ringkasan Bisnis -->
+    <string name="ringkasan_bisnis">Ringkasan Bisnis</string>
+    <string name="overview">OVERVIEW</string>
+    <string name="total_produk">Total Produk</string>
+    <string name="total_stok">Total Stok</string>
+    <string name="produk_stok_menipis">Produk Stok Menipis</string>
+    <string name="deskripsi_stok_menipis">Perlu perhatian dan pengisian stok</string>
+
+    <!-- Tombol dan Footer -->
+    <string name="kelola_inventaris">Kelola Inventaris Produk  →</string>
+    <string name="footer_beranda">MADE WITH LOVE • PELAN TAPI PASTRY ♡</string>
+
+    <string name="halo_admin">Halo, Admin! 👋</string>
+
+    <!-- Header Inventaris -->
+    <string name="inventory_subtitle">Inventory &amp; Product Management</string>
+    <string name="judul_inventaris">Inventaris Produk 🥐</string>
+    <string name="deskripsi_inventaris">Atur stok dan pantau produk pastry kamu.</string>
+
+    <!-- Pencarian dan Tombol -->
+    <string name="cari_produk">Cari produk pastry...</string>
+    <string name="tambah_produk_baru">+ Tambah Produk Baru</string>
+    <string name="tombol_transaksi_stok">📦 Transaksi Stok</string>
+    <string name="tombol_riwayat_stok">📋 Riwayat Stok</string>
+    <string name="koleksi_produk">Koleksi Produk</string>
+    <string name="filter">Filter</string>
+    <string name="filter_produk">Filter Produk</string>
+
+    <!-- Kondisi Kosong -->
+    <string name="belum_ada_produk">Belum ada produk 🥐\nTambahkan produk pertama kamu.</string>
+
+    <string name="brand_pelan_tapi_pastry">Pelan Tapi PASTRY.</string>
+
+    <!-- Halaman Riwayat Stok -->
+    <string name="judul_riwayat_stok">Riwayat Stok 📦</string>
+    <string name="deskripsi_riwayat_stok">Pantau setiap perubahan stok produk pastry kamu.</string>
+    <string name="riwayat_kosong">Belum ada riwayat transaksi.</string>
+
+    <!-- Item Produk -->
+    <string name="contoh_nama_produk">Croissant Butter</string>
+    <string name="contoh_kategori_produk">Kategori: Pastry</string>
+    <string name="contoh_harga_produk">Harga: Rp25.000</string>
+    <string name="contoh_stok_produk">Stok: 20</string>
+    <string name="contoh_kadaluarsa_produk">Kedaluwarsa: 20-12-2026</string>
+
+    <!-- Item Riwayat Stok -->
+    <string name="contoh_nama_riwayat">Blueberry Muffin</string>
+    <string name="contoh_jenis_riwayat">Masuk</string>
+    <string name="contoh_jumlah_riwayat">+2 pcs</string>
+    <string name="contoh_tanggal_riwayat">15-11-2026</string>
+
+    <!-- Halaman Detail Produk -->
+    <string name="detail_informasi_produk">Informasi lengkap produk pastry kamu</string>
+    <string name="informasi_produk">Informasi Produk</string>
+    <string name="harga_produk">Harga Produk</string>
+    <string name="jumlah_stok_produk">Jumlah Stok</string>
+    <string name="edit_produk">Edit Produk</string>
+    <string name="contoh_detail_nama">Nama Produk</string>
+    <string name="contoh_detail_kategori">Kategori Produk</string>
+    <string name="contoh_detail_harga">Rp0</string>
+    <string name="contoh_detail_stok">0 pcs</string>
+    <string name="contoh_detail_kadaluarsa">-</string>
+
+    <!-- Halaman Transaksi Stok -->
+    <string name="deskripsi_transaksi_stok">Catat setiap perubahan persediaan produk</string>
+    <string name="hint_jumlah_stok">Masukkan jumlah stok</string>
+    <string name="hint_tanggal_transaksi">Pilih tanggal transaksi</string>
+    <string name="simpan_transaksi">Simpan Transaksi</string>
+
+    <!-- Halaman Login -->
+    <string name="login_welcome">Selamat datang kembali!</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="masuk">Masuk</string>
+    <string name="belum_punya_akun">Belum punya akun? Daftar</string>
+
+    <!-- Halaman Register -->
+    <string name="buat_akun_baru">Buat Akun Baru</string>
+    <string name="register_tagline">Mulai perjalanan bersama Pelan Tapi PASTRY</string>
+    <string name="nama_lengkap">Nama lengkap</string>
+    <string name="password_minimal">Password (minimal 6 karakter)</string>
+    <string name="konfirmasi_password">Konfirmasi password</string>
+    <string name="daftar_sekarang">Daftar Sekarang</string>
+    <string name="sudah_punya_akun">Sudah punya akun? Masuk</string>
+
+    <!-- Sapaan Pengguna -->
+    <string name="admin_default">Admin</string>
+    <string name="halo_pengguna">Halo, %1$s! 👋</string>
+
+    <!-- Dialog Logout -->
+    <string name="ya_keluar">Ya, Keluar</string>
+
+    <!-- Filter Inventaris -->
+    <string name="semua_kategori">Semua kategori</string>
+    <string name="semua_tanggal">Semua tanggal</string>
+    <string name="belum_kadaluarsa">Belum kedaluwarsa</string>
+    <string name="sudah_kadaluarsa">Sudah kedaluwarsa</string>
+
+    <!-- Pengurutan Produk -->
+    <string name="urutan_default">Urutan default</string>
+    <string name="harga_termurah">Harga termurah</string>
+    <string name="harga_termahal">Harga termahal</string>
+    <string name="stok_paling_sedikit">Stok paling sedikit</string>
+    <string name="stok_paling_banyak">Stok paling banyak</string>
+    <string name="kadaluarsa_terdekat">Kedaluwarsa terdekat</string>
+    <string name="kadaluarsa_terjauh">Kedaluwarsa terjauh</string>
+
+    <!-- Pesan Inventaris -->
+    <string name="tutup_filter">Tutup Filter</string>
+    <string name="produk_tidak_ditemukan">Produk tidak ditemukan 😕\nCoba ubah pencarian atau filter.</string>
+
+    <!-- Hapus Produk -->
+    <string name="judul_hapus_produk">Hapus Produk?</string>
+    <string name="konfirmasi_hapus_produk">Apakah kamu yakin ingin menghapus %1$s?</string>
+    <string name="produk_berhasil_dihapus">Produk berhasil dihapus</string>
+    <string name="produk_gagal_dihapus">Produk gagal dihapus</string>
+
+    <!-- Pesan Detail Produk -->
+    <string name="pesan_id_produk_tidak_valid">Produk tidak ditemukan</string>
+    <string name="pesan_data_produk_tidak_ditemukan">Data produk tidak ditemukan</string>
+    <string name="format_stok_pcs">%1$d pcs</string>
+
+    <!-- Tambah dan Edit Produk -->
+    <string name="judul_edit_produk">Edit Produk</string>
+    <string name="simpan_perubahan">Simpan Perubahan</string>
+    <string name="simpan_produk">Simpan Produk</string>
+
+    <!-- Validasi Produk -->
+    <string name="semua_data_produk_wajib_diisi">Semua data produk wajib diisi!</string>
+    <string name="error_harga_lebih_dari_nol">Harga harus lebih dari 0</string>
+    <string name="error_stok_tidak_negatif">Stok tidak boleh negatif</string>
+
+    <!-- Hasil Penyimpanan -->
+    <string name="produk_berhasil_diperbarui">Produk berhasil diperbarui!</string>
+    <string name="produk_berhasil_disimpan">Produk berhasil disimpan!</string>
+    <string name="gagal_menyimpan_data_produk">Gagal menyimpan data produk!</string>
+
+    <!-- Transaksi Stok -->
+    <string name="pesan_belum_ada_produk_transaksi">Belum ada produk dalam inventaris</string>
+
+    <!-- Validasi Transaksi -->
+    <string name="error_jumlah_stok_wajib">Jumlah stok wajib diisi</string>
+    <string name="error_jumlah_harus_positif">Jumlah harus lebih dari 0</string>
+    <string name="error_tanggal_wajib">Tanggal wajib dipilih</string>
+    <string name="error_stok_tersedia">Stok tersedia hanya %1$d pcs</string>
+    <string name="pesan_stok_tidak_mencukupi">Stok tidak mencukupi!</string>
+
+    <!-- Hasil Transaksi -->
+    <string name="pesan_stok_berhasil_masuk">Stok berhasil ditambahkan!</string>
+    <string name="pesan_stok_berhasil_keluar">Stok berhasil dikurangi!</string>
+    <string name="pesan_transaksi_gagal">Transaksi gagal disimpan!</string>
+
+    <!-- Pesan Login -->
+    <string name="error_email_kosong">Email harus diisi</string>
+    <string name="error_password_kosong">Password harus diisi</string>
+    <string name="login_memeriksa">Memeriksa...</string>
+    <string name="login_berhasil">Login berhasil!</string>
+    <string name="login_gagal">Login gagal</string>
+
+    <!-- Validasi Register -->
+    <string name="error_nama_kosong">Nama harus diisi</string>
+    <string name="error_format_email">Format email tidak valid</string>
+    <string name="error_password_minimal">Password minimal 6 karakter</string>
+    <string name="error_konfirmasi_password_kosong">Konfirmasi password harus diisi</string>
+    <string name="error_password_tidak_sama">Password tidak sama</string>
+
+    <!-- Proses Register -->
+    <string name="register_memproses">Mendaftarkan...</string>
+    <string name="register_berhasil">Pendaftaran berhasil!</string>
+    <string name="register_gagal">Pendaftaran gagal</string>
+
+    <!-- Format Informasi Produk -->
+    <string name="format_kategori_produk">Kategori: %1$s</string>
+    <string name="format_harga_produk">Harga: %1$s</string>
+    <string name="format_stok_produk">Stok: %1$d</string>
+    <string name="format_kadaluarsa_produk">Kedaluwarsa: %1$s</string>
+
+    <!-- Format Riwayat Transaksi -->
+    <string name="format_jumlah_riwayat">%1$s%2$d pcs</string>
+    <string name="format_tanggal_riwayat">Tanggal: %1$s</string>
+
+    <!-- Notifikasi Stok Pastry -->
+    <string name="notification_channel_name">Peringatan Stok Pastry</string>
+    <string name="notification_channel_description">Notifikasi ketika stok produk pastry menipis</string>
+    <string name="notification_stock_title">Stok Produk Menipis! 🥐</string>
+    <string name="notification_stock_short">%1$s tersisa %2$d pcs. Segera tambahkan stok.</string>
+    <string name="notification_stock_long">%1$s sekarang hanya tersisa %2$d pcs. Segera lakukan penambahan stok.</string>
+
+    <!-- Halaman Kasir -->
+    <string name="kasir_title">Kasir</string>
+    <string name="kasir_subtitle">Layani pembelian pelanggan dengan mudah.</string>
+    <string name="kasir_cari_produk">Cari nama produk pastry...</string>
+    <string name="kasir_daftar_produk">Pilih Produk</string>
+    <string name="kasir_keranjang">Keranjang Belanja</string>
+    <string name="kasir_keranjang_kosong">Belum ada produk di keranjang.</string>
+    <string name="kasir_total_belanja">Total Belanja</string>
+    <string name="kasir_lanjut_pembayaran">Lanjut Pembayaran</string>
+    <string name="kasir_tambah">Tambah</string>
+    <string name="kasir_produk_tidak_ditemukan">Produk tidak ditemukan.</string>
+
+    <string name="kasir_stok_habis">Stok Habis</string>
+    <string name="format_stok_kasir">%1$d pcs tersedia</string>
+
+    <string name="format_subtotal_keranjang">Subtotal: %1$s</string>
+
+    <!-- Proses Kasir -->
+    <string name="format_jumlah_item_kasir">%1$d item dalam keranjang</string>
+    <string name="kasir_produk_ditambahkan">%1$s ditambahkan ke keranjang</string>
+    <string name="kasir_stok_maksimal_keranjang">Jumlah pembelian sudah mencapai stok tersedia.</string>
+    <string name="kasir_pembayaran_tahap_berikutnya">Halaman pembayaran sedang disiapkan.</string>
+
+    <!-- Menu Kasir Beranda -->
+    <string name="buka_kasir">🛒 Buka Kasir</string>
+
+    <!-- Halaman Pembayaran -->
+    <string name="pembayaran_title">Pembayaran</string>
+    <string name="pembayaran_subtitle">Selesaikan transaksi pelanggan.</string>
+    <string name="pembayaran_ringkasan">Ringkasan Pembelian</string>
+    <string name="pembayaran_total">Total Pembayaran</string>
+    <string name="pembayaran_uang">Uang Diterima</string>
+    <string name="pembayaran_hint_uang">Masukkan uang pelanggan</string>
+    <string name="pembayaran_kembalian">Kembalian</string>
+    <string name="pembayaran_proses">Proses Pembayaran</string>
+    <string name="pembayaran_belum_ada">Belum ada pembayaran</string>
+
+    <!-- Proses Pembayaran -->
+    <string name="pembayaran_item_ringkasan">%1$s × %2$d — %3$s</string>
+    <string name="pembayaran_error_data">Data keranjang tidak valid.</string>
+    <string name="pembayaran_error_uang_kosong">Uang diterima wajib diisi.</string>
+    <string name="pembayaran_error_uang_kurang">Uang yang diterima belum mencukupi.</string>
+    <string name="pembayaran_berhasil">Pembayaran berhasil!</string>
+    <string name="pembayaran_detail_sukses">Nomor transaksi: %1$s\nTotal: %2$s\nKembalian: %3$s</string>
+    <string name="pembayaran_gagal">Transaksi gagal disimpan. Silakan coba lagi.</string>
+
+    <string name="riwayat_penjualan_title">Riwayat Penjualan</string>
+    <string name="riwayat_penjualan_subtitle">Daftar transaksi penjualan Pelan Tapi PASTRY.</string>
+    <string name="riwayat_penjualan_kosong">Belum ada transaksi penjualan.</string>
+    <string name="riwayat_penjualan_nomor">Nomor Transaksi</string>
+    <string name="riwayat_penjualan_tanggal">Tanggal Transaksi</string>
+    <string name="riwayat_penjualan_total">Total Pembayaran</string>
+    <string name="riwayat_penjualan_uang">Uang Diterima</string>
+    <string name="riwayat_penjualan_kembalian">Kembalian</string>
+    <string name="riwayat_penjualan_detail">Lihat Detail</string>
+    <string name="riwayat_penjualan_gagal">Gagal memuat riwayat penjualan.</string>
+    <string name="format_nomor_transaksi">No. %1$s</string>
+
+    <string name="menu_riwayat_penjualan">Penjualan</string>
+
+    <string name="detail_penjualan_title">Detail Transaksi</string>
+    <string name="detail_penjualan_produk">Daftar Produk Dibeli</string>
+    <string name="detail_penjualan_jumlah">Jumlah</string>
+    <string name="detail_penjualan_harga">Harga Satuan</string>
+    <string name="detail_penjualan_subtotal">Subtotal</string>
+    <string name="detail_penjualan_total">Total Pembayaran</string>
+    <string name="detail_penjualan_uang">Uang Diterima</string>
+    <string name="detail_penjualan_kembalian">Kembalian</string>
+    <string name="detail_penjualan_gagal">Gagal memuat detail transaksi.</string>
+    <string name="detail_penjualan_kosong">Tidak ada detail produk pada transaksi ini.</string>
+
+    <string name="detail_format_harga">Harga satuan: %1$s</string>
+    <string name="detail_format_jumlah">Jumlah: %1$d pcs</string>
+    <string name="detail_format_subtotal">Subtotal: %1$s</string>
+
+    <string name="laporan_title">Laporan Penjualan</string>
+    <string name="laporan_subtitle">Ringkasan hasil penjualan Pelan Tapi PASTRY.</string>
+    <string name="laporan_hari_ini">Pendapatan Hari Ini</string>
+    <string name="laporan_bulan_ini">Pendapatan Bulan Ini</string>
+    <string name="laporan_total_transaksi">Total Transaksi</string>
+    <string name="laporan_produk_terlaris">Produk Terlaris</string>
+    <string name="laporan_belum_ada">Belum ada data penjualan.</string>
+    <string name="laporan_jumlah_transaksi">%1$d transaksi</string>
+    <string name="laporan_jumlah_terjual">%1$d pcs terjual</string>
+    <string name="laporan_gagal">Gagal memuat laporan penjualan.</string>
+    <string name="menu_laporan">Laporan</string>
+</resources>

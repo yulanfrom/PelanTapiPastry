@@ -1,0 +1,19 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.PelanTapiPastry" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/cream</item>
+    </style>
+
+    <!-- Theme Khusus Splash Screen Kustom (Night Mode) -->
+    <style name="Theme.App.Splash" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:windowBackground">@color/cream</item>
+        <item name="android:statusBarColor">@color/cream</item>
+        <item name="android:navigationBarColor">@color/cream</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+
+        <!-- Android 12+ System Splash Screen -->
+        <item name="android:windowSplashScreenBackground" tools:targetApi="31">@color/cream</item>
+        <item name="android:windowSplashScreenAnimatedIcon" tools:targetApi="31">@drawable/ic_transparent</item>
+    </style>
+</resources>

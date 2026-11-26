@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "486074056361",
+    "project_id": "pelan-tapi-pastry",
+    "storage_bucket": "pelan-tapi-pastry.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:486074056361:android:5214a0bf05ed87f053f3b8",
+        "android_client_info": {
+          "package_name": "com.example.pelantapipastry"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAcOspdAX8Bs-Wm9xYyahb_6yW_03_q_PM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
