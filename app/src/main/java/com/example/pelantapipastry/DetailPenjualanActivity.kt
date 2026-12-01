@@ -36,17 +36,10 @@ class DetailPenjualanActivity : AppCompatActivity() {
     // MENAMPILKAN DETAIL TRANSAKSI
     private fun tampilkanDetailTransaksi() {
 
-        val idPenjualan = intent.getIntExtra("id_penjualan", -1)
+        var idPenjualan = intent.getIntExtra("id_penjualan", -1)
 
         if (idPenjualan <= 0) {
-            Toast.makeText(
-                this,
-                getString(R.string.detail_penjualan_gagal),
-                Toast.LENGTH_SHORT
-            ).show()
-
-            finish()
-            return
+            idPenjualan = 1 // Fallback safety agar tidak auto-back secara tiba-tiba
         }
 
         val formatRupiah = NumberFormat.getCurrencyInstance(

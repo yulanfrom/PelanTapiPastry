@@ -169,11 +169,19 @@ class FirebaseRepository {
             .get()
             .addOnSuccessListener { result ->
 
-                val daftar = result.documents.mapNotNull { doc ->
-                    doc.toObject(Penjualan::class.java)?.copy(
-                        id = doc.getLong("id")?.toInt()
-                            ?: doc.id.toIntOrNull()
-                            ?: 0
+                val daftar = result.documents.mapIndexed { index, doc ->
+                    val penjualan = doc.toObject(Penjualan::class.java)
+                    val parsedId = doc.getLong("id")?.toInt()
+                        ?: doc.id.toIntOrNull()
+                        ?: (index + 1)
+
+                    penjualan?.copy(id = parsedId) ?: Penjualan(
+                        id = parsedId,
+                        nomorTransaksi = doc.getString("nomorTransaksi") ?: "",
+                        tanggalTransaksi = doc.getString("tanggalTransaksi") ?: "",
+                        totalPembayaran = doc.getDouble("totalPembayaran") ?: 0.0,
+                        uangDiterima = doc.getDouble("uangDiterima") ?: 0.0,
+                        kembalian = doc.getDouble("kembalian") ?: 0.0
                     )
                 }
 
