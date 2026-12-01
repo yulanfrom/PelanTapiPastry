@@ -1,16 +1,18 @@
-
 package com.example.pelantapipastry
 
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.google.firebase.auth.FirebaseAuth
 import android.view.View
 import android.widget.ProgressBar
+import android.text.method.HideReturnsTransformationMethod
+import android.text.method.PasswordTransformationMethod
 
 class LoginActivity : AppCompatActivity() {
 
@@ -24,9 +26,26 @@ class LoginActivity : AppCompatActivity() {
 
         val etEmail = findViewById<EditText>(R.id.etEmail)
         val etPassword = findViewById<EditText>(R.id.etPassword)
+        val btnTogglePassword = findViewById<ImageView>(R.id.btnTogglePassword)
         val btnLogin = findViewById<Button>(R.id.btnLogin)
         val tvRegister = findViewById<TextView>(R.id.tvRegister)
         val progressLogin = findViewById<ProgressBar>(R.id.progressLogin)
+
+        var isPasswordVisible = false
+
+        // FITUR SHOW/HIDE PASSWORD
+        btnTogglePassword.setOnClickListener {
+            isPasswordVisible = !isPasswordVisible
+            val selection = etPassword.selectionEnd
+            if (isPasswordVisible) {
+                etPassword.transformationMethod = HideReturnsTransformationMethod.getInstance()
+                btnTogglePassword.setImageResource(android.R.drawable.ic_menu_manage)
+            } else {
+                etPassword.transformationMethod = PasswordTransformationMethod.getInstance()
+                btnTogglePassword.setImageResource(android.R.drawable.ic_menu_view)
+            }
+            etPassword.setSelection(selection)
+        }
 
         // TOMBOL LOGIN
         btnLogin.setOnClickListener {

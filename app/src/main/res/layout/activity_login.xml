@@ -1,5 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/bg_pastry_pattern">
@@ -60,18 +61,36 @@
                 android:textColor="@color/coffee"
                 android:textColorHint="#936F61"/>
 
-            <EditText
-                android:id="@+id/etPassword"
+            <FrameLayout
                 android:layout_width="match_parent"
-                android:layout_height="46dp"
-                android:hint="@string/password"
-                android:inputType="textPassword"
-                android:padding="10dp"
-                android:textSize="14sp"
-                android:layout_marginTop="8dp"
-                android:backgroundTint="@color/caramel"
-                android:textColor="@color/coffee"
-                android:textColorHint="#936F61"/>
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp">
+
+                <EditText
+                    android:id="@+id/etPassword"
+                    android:layout_width="match_parent"
+                    android:layout_height="46dp"
+                    android:hint="@string/password"
+                    android:inputType="textPassword"
+                    android:padding="10dp"
+                    android:paddingEnd="45dp"
+                    android:textSize="14sp"
+                    android:backgroundTint="@color/caramel"
+                    android:textColor="@color/coffee"
+                    android:textColorHint="#936F61"/>
+
+                <ImageView
+                    android:id="@+id/btnTogglePassword"
+                    android:layout_width="32dp"
+                    android:layout_height="32dp"
+                    android:layout_gravity="end|center_vertical"
+                    android:layout_marginEnd="8dp"
+                    android:background="?attr/selectableItemBackgroundBorderless"
+                    android:contentDescription="Tampilkan Password"
+                    android:padding="4dp"
+                    android:src="@android:drawable/ic_menu_view"
+                    app:tint="@color/coffee" />
+            </FrameLayout>
 
             <Button
                 android:id="@+id/btnLogin"

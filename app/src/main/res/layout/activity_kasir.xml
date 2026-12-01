@@ -272,12 +272,12 @@
             android:textColor="@color/muted_brown"
             android:textSize="13sp" />
 
-        <androidx.recyclerview.widget.RecyclerView
-            android:id="@+id/rvKeranjang"
+        <LinearLayout
+            android:id="@+id/llKeranjangContainer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:clipToPadding="false"
-            android:nestedScrollingEnabled="false" />
+            android:orientation="vertical"
+            android:visibility="gone" />
 
         <!-- RINGKASAN PEMBAYARAN -->
         <com.google.android.material.card.MaterialCardView

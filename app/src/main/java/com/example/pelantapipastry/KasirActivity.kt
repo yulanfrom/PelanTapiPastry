@@ -1,12 +1,16 @@
-
 package com.example.pelantapipastry
 
 import android.content.Intent
+import android.content.res.ColorStateList
+import android.graphics.Color
 import android.os.Bundle
 import android.text.Editable
 import android.text.TextWatcher
+import android.view.LayoutInflater
+import android.view.View
 import android.widget.EditText
 import android.widget.ImageButton
+import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
@@ -23,7 +27,7 @@ class KasirActivity : AppCompatActivity() {
     private lateinit var firebaseRepository: FirebaseRepository
 
     private lateinit var rvProduk: RecyclerView
-    private lateinit var rvKeranjang: RecyclerView
+    private lateinit var llKeranjangContainer: LinearLayout
 
     private lateinit var etCariProduk: EditText
 
@@ -35,7 +39,6 @@ class KasirActivity : AppCompatActivity() {
     private lateinit var btnLanjutPembayaran: MaterialButton
 
     private lateinit var adapterProduk: ProdukKasirAdapter
-    private lateinit var adapterKeranjang: KeranjangAdapter
 
     private var semuaProduk = arrayListOf<Produk>()
 
@@ -53,7 +56,6 @@ class KasirActivity : AppCompatActivity() {
 
             if (result.resultCode == RESULT_OK) {
                 daftarKeranjang.clear()
-                adapterKeranjang.notifyDataSetChanged()
                 perbaruiTampilanKeranjang()
             }
 
@@ -69,7 +71,7 @@ class KasirActivity : AppCompatActivity() {
 
         // INISIALISASI KOMPONEN
         rvProduk = findViewById(R.id.rvProdukKasir)
-        rvKeranjang = findViewById(R.id.rvKeranjang)
+        llKeranjangContainer = findViewById(R.id.llKeranjangContainer)
 
         etCariProduk = findViewById(R.id.etCariProdukKasir)
 
@@ -93,8 +95,8 @@ class KasirActivity : AppCompatActivity() {
             findViewById<BottomNavigationView>(R.id.bottomNavigation)
 
         bottomNavigation.setItemActiveIndicatorColor(
-            android.content.res.ColorStateList.valueOf(
-                android.graphics.Color.parseColor("#FCE8E8")
+            ColorStateList.valueOf(
+                Color.parseColor("#FCE8E8")
             )
         )
 
@@ -134,9 +136,8 @@ class KasirActivity : AppCompatActivity() {
             }
         }
 
-        // LAYOUT MANAGER
+        // LAYOUT MANAGER PRODUK
         rvProduk.layoutManager = LinearLayoutManager(this)
-        rvKeranjang.layoutManager = LinearLayoutManager(this)
 
         // ADAPTER PRODUK
         adapterProduk = ProdukKasirAdapter(
@@ -146,15 +147,6 @@ class KasirActivity : AppCompatActivity() {
         }
 
         rvProduk.adapter = adapterProduk
-
-        // ADAPTER KERANJANG
-        adapterKeranjang = KeranjangAdapter(
-            daftarKeranjang
-        ) {
-            perbaruiTampilanKeranjang()
-        }
-
-        rvKeranjang.adapter = adapterKeranjang
 
         // TAMPILKAN DATA AWAL
         tampilkanProduk()
@@ -224,14 +216,14 @@ class KasirActivity : AppCompatActivity() {
 
         if (semuaProduk.isEmpty()) {
 
-            rvProduk.visibility = android.view.View.GONE
-            tvProdukKosong.visibility = android.view.View.VISIBLE
+            rvProduk.visibility = View.GONE
+            tvProdukKosong.visibility = View.VISIBLE
             tvProdukKosong.text = getString(R.string.belum_ada_produk)
 
         } else {
 
-            rvProduk.visibility = android.view.View.VISIBLE
-            tvProdukKosong.visibility = android.view.View.GONE
+            rvProduk.visibility = View.VISIBLE
+            tvProdukKosong.visibility = View.GONE
         }
     }
 
@@ -250,8 +242,8 @@ class KasirActivity : AppCompatActivity() {
 
         if (hasilFilter.isEmpty()) {
 
-            rvProduk.visibility = android.view.View.GONE
-            tvProdukKosong.visibility = android.view.View.VISIBLE
+            rvProduk.visibility = View.GONE
+            tvProdukKosong.visibility = View.VISIBLE
 
             tvProdukKosong.text = if (semuaProduk.isEmpty()) {
                 getString(R.string.belum_ada_produk)
@@ -261,8 +253,8 @@ class KasirActivity : AppCompatActivity() {
 
         } else {
 
-            rvProduk.visibility = android.view.View.VISIBLE
-            tvProdukKosong.visibility = android.view.View.GONE
+            rvProduk.visibility = View.VISIBLE
+            tvProdukKosong.visibility = View.GONE
         }
     }
 
@@ -278,8 +270,10 @@ class KasirActivity : AppCompatActivity() {
             return
         }
 
+        // Cek berdasarkan nama produk dan id agar produk berbeda tersimpan sebagai item terpisah
         val itemLama = daftarKeranjang.find {
-            it.produk.id == produk.id
+            it.produk.namaProduk.equals(produk.namaProduk, ignoreCase = true) ||
+                    (produk.id != 0 && it.produk.id == produk.id)
         }
 
         if (itemLama != null) {
@@ -309,7 +303,6 @@ class KasirActivity : AppCompatActivity() {
             )
         }
 
-        adapterKeranjang.notifyDataSetChanged()
         perbaruiTampilanKeranjang()
 
         Toast.makeText(
@@ -322,7 +315,7 @@ class KasirActivity : AppCompatActivity() {
         ).show()
     }
 
-    // MEMPERBARUI JUMLAH ITEM DAN TOTAL BELANJA
+    // MEMPERBARUI JUMLAH ITEM, TOTAL BELANJA, DAN MERENDER KARTU KERANJANG SECARA DINAMIS
     private fun perbaruiTampilanKeranjang() {
 
         val jumlahItem = daftarKeranjang.sumOf {
@@ -340,25 +333,62 @@ class KasirActivity : AppCompatActivity() {
 
         tvTotalBelanja.text = formatRupiah.format(totalBelanja)
 
-        // TAMPILKAN KONDISI KERANJANG
+        // RENDER KARTU KERANJANG SECARA DINAMIS KE LL_KERANJANG_CONTAINER
+        llKeranjangContainer.removeAllViews()
+
         if (daftarKeranjang.isEmpty()) {
 
-            rvKeranjang.visibility = android.view.View.GONE
-            tvKeranjangKosong.visibility = android.view.View.VISIBLE
+            llKeranjangContainer.visibility = View.GONE
+            tvKeranjangKosong.visibility = View.VISIBLE
 
         } else {
 
-            rvKeranjang.visibility = android.view.View.VISIBLE
-            tvKeranjangKosong.visibility = android.view.View.GONE
+            llKeranjangContainer.visibility = View.VISIBLE
+            tvKeranjangKosong.visibility = View.GONE
+
+            daftarKeranjang.forEach { item ->
+                val itemView = LayoutInflater.from(this).inflate(R.layout.item_keranjang, llKeranjangContainer, false)
+
+                val tvNama = itemView.findViewById<TextView>(R.id.tvNamaProdukKeranjang)
+                val tvHarga = itemView.findViewById<TextView>(R.id.tvHargaProdukKeranjang)
+                val tvJumlah = itemView.findViewById<TextView>(R.id.tvJumlahProdukKeranjang)
+                val tvSubtotal = itemView.findViewById<TextView>(R.id.tvSubtotalProdukKeranjang)
+                val btnTambah = itemView.findViewById<MaterialButton>(R.id.btnTambahJumlah)
+                val btnKurangi = itemView.findViewById<MaterialButton>(R.id.btnKurangiJumlah)
+                val btnHapus = itemView.findViewById<ImageButton>(R.id.btnHapusItem)
+
+                tvNama.text = item.produk.namaProduk
+                tvHarga.text = getString(R.string.format_harga_produk, formatRupiah.format(item.produk.harga))
+                tvJumlah.text = item.jumlah.toString()
+                tvSubtotal.text = getString(R.string.format_subtotal_keranjang, formatRupiah.format(item.subtotal))
+
+                btnKurangi.isEnabled = item.jumlah > 1
+                btnKurangi.setOnClickListener {
+                    if (item.jumlah > 1) {
+                        item.jumlah--
+                        perbaruiTampilanKeranjang()
+                    }
+                }
+
+                btnTambah.isEnabled = item.jumlah < item.produk.stok
+                btnTambah.setOnClickListener {
+                    if (item.jumlah < item.produk.stok) {
+                        item.jumlah++
+                        perbaruiTampilanKeranjang()
+                    }
+                }
+
+                btnHapus.setOnClickListener {
+                    daftarKeranjang.remove(item)
+                    perbaruiTampilanKeranjang()
+                }
+
+                llKeranjangContainer.addView(itemView)
+            }
         }
 
         // TOMBOL AKTIF JIKA KERANJANG TIDAK KOSONG
-        btnLanjutPembayaran.isEnabled =
-            daftarKeranjang.isNotEmpty()
-
-        if (::adapterKeranjang.isInitialized) {
-            adapterKeranjang.notifyDataSetChanged()
-        }
+        btnLanjutPembayaran.isEnabled = daftarKeranjang.isNotEmpty()
     }
 
     // MEMBUKA HALAMAN PEMBAYARAN
